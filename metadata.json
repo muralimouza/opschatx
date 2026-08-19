@@ -1,0 +1,6 @@
+{
+  "name": "Claude AI Self-Hosted Workspace",
+  "description": "A self-hosted Claude AI interface with on-prem Ollama and n8n integrations, model library management, API oversight, dark mode, and request logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
